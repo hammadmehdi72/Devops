@@ -30,11 +30,16 @@ uvicorn main:app --reload
 | /trigger-error | GET | Test Sentry |
 ## Screenshots
 
+## Screenshots
+
 ### Swagger UI
-![Swagger](ss/swagger.png)
+![Swagger](ss/1.png)
 
 ### Sentry Error Tracking
-![Sentry](ss/sentry.png)
+![Sentry](ss/2.png)
 
-### Terminal
-![Terminal](ss/terminal.png)
+### Terminal Running
+![Terminal](ss/3.png)
+
+### API Response
+![API](ss/4.png)
